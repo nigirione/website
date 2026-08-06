@@ -23,7 +23,6 @@ menu_items = [
   {"number": "607","title": "Porco Agridoce","image": "resources/img/607.png"},
   {"number": "608","title": "Frango c/ Amêndoas","image": "resources/img/608.png"},
   {"number": "609","title": "Frango c/ piri-piri","image": "resources/img/609.png"},
-  {"number": "610","title": "Pato Assado c/ Molho","image": "resources/img/610.png"},
   {"number": "611","title": "Amêijoas","image": "resources/img/611.png"},
   {"number": "612","title": "Frango c/ Caril","image": "resources/img/612.png"},
   {"number": "614","title": "Frango c/ Molho","image": "resources/img/614.png"},
