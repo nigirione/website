@@ -75,6 +75,10 @@ function fetchAndDisplayMenu(jsonFile, menuDivId, menuDivClass) {
               <h6>${item.title}</h6>
               <p>${item.pieces}</p>
               <p><strong style="color: rgb(210, 55, 57); font-size: 12px;">${item.obv}</strong></p>
+              ${item.number == 94 ? 
+                '<p><strong style="color: rgb(210, 55, 57); font-size: 12px;">Disponível só no Buffet à La Carte</strong></p>' 
+                : ''
+              }
             `;
           }else if (item.pieces) {  // New condition for 'obv' field
             menuItem.innerHTML = `
