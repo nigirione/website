@@ -1,20 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel = "shortcut icon" href="resources/img/miniLogo.png" type="image/x-icon">
+  <link rel = "shortcut icon" href="../resources/img/miniLogo.png" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NIGIRI-ONE</title>
-  <link rel="stylesheet" href="resources/css/style.css">
+  <link rel="stylesheet" href="../resources/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <script src="resources/js/functions.js"></script>
+  <script src="../resources/js/functions.js"></script>
 </head>
 <body>
 
   <header class="sticky-header">
     <div class="header">
       <div class="logo">
-        <img src="resources/img/logo_good.png"  class="logo-header" alt="NIGIRI-ONE RESTAURANTE JAPONÊS" class="alt-text">
+        <img src="../resources/img/logo_good.png"  class="logo-header" alt="NIGIRI-ONE RESTAURANTE JAPONÊS" class="alt-text">
       </div>
       
       <div class="filter_content">
@@ -26,7 +26,7 @@
 
 
   <div class="content">
-    <img src="resources/img/3_sushi.jpg" class="img_3_sushi">
+    <img src="../resources/img/3_sushi.jpg" class="img_3_sushi">
     <p> <strong>
       <span class="carte-info">ALMOÇOS NOS DIAS ÚTEIS</span> 
     </strong></p>
@@ -82,7 +82,7 @@
 
     <p>Bebidas, Sobremesas e Cafés não incluídos no <strong>BUFFET</strong> e no <strong>MENU</strong>.</p>
 
-    <img src="resources/img/allergen_icons.png" alt="allergen_icons" class="img_allergen_icons">
+    <img src="../resources/img/allergen_icons.png" alt="allergen_icons" class="img_allergen_icons">
     <p class="strong_red_for_info">Alergénios</p>
     <p class="allergen_info">Se tiver alergia e/ou intolerância alimentar, diga-nos do que é alérgico e teremos todo o cuidado em preparar o seu prato.</p>
 
@@ -114,7 +114,7 @@
 
         <div id="new" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/new_dishes.json', 'new' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/new_dishes.json', 'new' ,'dishes-item');
           </script>
       </div>
 
@@ -123,7 +123,7 @@
 
         <div id="nigiri" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/nigiri.json', 'nigiri' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/nigiri.json', 'nigiri' ,'dishes-item');
           </script>
       </div>
 
@@ -132,7 +132,7 @@
 
         <div id="sashimi" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/sashimi.json', 'sashimi' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/sashimi.json', 'sashimi' ,'dishes-item');
           </script>
       </div>
       
@@ -141,7 +141,7 @@
 
         <div id="maki" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/maki.json', 'maki' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/maki.json', 'maki' ,'dishes-item');
           </script>
       </div>
 
@@ -150,7 +150,7 @@
 
         <div id="queijo" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/queijo.json', 'queijo' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/queijo.json', 'queijo' ,'dishes-item');
           </script>
       </div>
 
@@ -159,7 +159,7 @@
 
         <div id="ovo" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/ovo.json', 'ovo' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/ovo.json', 'ovo' ,'dishes-item');
           </script>
       </div>
 
@@ -168,7 +168,7 @@
 
         <div id="california" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/california.json', 'california' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/california.json', 'california' ,'dishes-item');
           </script>
       </div>
 
@@ -177,7 +177,7 @@
 
         <div id="wraps" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/wraps.json', 'wraps' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/wraps.json', 'wraps' ,'dishes-item');
           </script>
       </div>
 
@@ -186,7 +186,7 @@
 
         <div id="big_roles" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/big_roles.json', 'big_roles' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/big_roles.json', 'big_roles' ,'dishes-item');
           </script>
       </div>
 
@@ -216,8 +216,10 @@
         </div>
 
         <div class="temaki_div_right">
-          <div class="temaki_img">
-            <img src="resources/img/temaki.jpg" alt="Temaki img">
+          <div class="temaki_img_block">
+            <div class="temaki_img">
+            <img src="../resources/img/temaki.jpg" alt="Temaki img">
+            </div>
           </div>
         </div>
 
@@ -229,7 +231,7 @@
 
         <div id="slim" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/slim.json', 'slim' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/slim.json', 'slim' ,'dishes-item');
           </script>
       </div>
 
@@ -238,7 +240,7 @@
 
         <div id="spicy" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/spicy.json', 'spicy' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/spicy.json', 'spicy' ,'dishes-item');
           </script>
       </div>
       
@@ -247,7 +249,7 @@
 
         <div id="combi" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/combi.json', 'combi' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/combi.json', 'combi' ,'dishes-item');
           </script>
       </div>
 
@@ -256,7 +258,7 @@
 
         <div id="varied" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/varied.json', 'varied' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/varied.json', 'varied' ,'dishes-item');
           </script>
       </div>
 
@@ -265,7 +267,7 @@
       <!-- only for visual effect -->
     <div id = "kitchen_new" class="centered-content">
       <div class="logo-black">
-          <img src="resources/img/logo_black_round_shape.png" alt="NIGIRI-ONE RESTAURANTE JAPONÊS">
+          <img src="../resources/img/logo_black_round_shape.png" alt="NIGIRI-ONE RESTAURANTE JAPONÊS">
       </div>
     </div>  
 
@@ -276,7 +278,7 @@
 
         <div id="kitchen" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/kitchen.json', 'kitchen' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/kitchen.json', 'kitchen' ,'dishes-item');
           </script>
       </div>
 
@@ -285,7 +287,7 @@
 
         <div id="fried" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/fried.json', 'fried' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/fried.json', 'fried' ,'dishes-item');
           </script>
       </div>
 
@@ -294,7 +296,7 @@
 
         <div id="soup" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/soups.json', 'soup' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/soups.json', 'soup' ,'dishes-item');
           </script>
       </div>
 
@@ -303,7 +305,7 @@
 
         <div id="grilled" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/grilled.json', 'grilled' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/grilled.json', 'grilled' ,'dishes-item');
           </script>
       </div>
 
@@ -312,7 +314,7 @@
 
         <div id="yakitori" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/yakitori.json', 'yakitori' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/yakitori.json', 'yakitori' ,'dishes-item');
           </script>
       </div>
 
@@ -321,7 +323,7 @@
 
         <div id="salad" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/salad.json', 'salad' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/salad.json', 'salad' ,'dishes-item');
           </script>
       </div>
 
@@ -330,7 +332,7 @@
 
         <div id="donburi" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/donburi.json', 'donburi' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/donburi.json', 'donburi' ,'dishes-item');
           </script>
       </div>
     </div>
@@ -343,7 +345,7 @@
 
         <div id="dessert" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/dessert.json', 'dessert' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/dessert.json', 'dessert' ,'dishes-item');
           </script>
       </div>
 
@@ -352,7 +354,7 @@
 
         <div id="dessert_out" class="menu-container"></div>
           <script>
-            fetchAndDisplayMenu('resources/py/json/dessert_out_of_list.json', 'dessert_out' ,'dishes-item');
+            fetchAndDisplayMenu('../resources/py/json/dessert_out_of_list.json', 'dessert_out' ,'dishes-item');
           </script>
       </div>
 
@@ -361,7 +363,7 @@
     <!-- only for visual effect -->
     <div id ="drinks_new"class="centered-content">
       <div class="logo-white">
-          <img src="resources/img/logo_white.png" alt="NIGIRI-ONE RESTAURANTE JAPONÊS">
+          <img src="../resources/img/logo_white.png" alt="NIGIRI-ONE RESTAURANTE JAPONÊS">
       </div>
     </div>  
 
@@ -617,7 +619,7 @@
   </div>
 
   <footer>
-    <p>@NIGIRI-ONE 2025</p>
+    <p>@NIGIRI-ONE 2027</p>
   </footer>
   
 </body>
